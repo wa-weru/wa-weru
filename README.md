@@ -1,12 +1,21 @@
-# Hello, I'm Ashley 👋
+# Hello, I'm Ashley 
 
-IT diploma graduate and BSc IT student interested in technical support, networking, Python and AI.
+IT diploma graduate and BSc IT student interested in
+technical support, networking, Python and AI.
 
 ## Projects
-- [IT Support Ticket Tracker](https://github.com/ashleywaweru-dev/it-support-ticket-tracker) — Python command-line helpdesk practice project.
-- [Portfolio website](https://github.com/ashleywaweru-dev/portfolio-website) — Personal technology portfolio.
 
-## Learning
-Python • Git • Networking • AI and machine learning
+- [IT Support Ticket Tracker](https://github.com/wa-weru/it-support-ticket-tracker) — Python command-line helpdesk practice project.
 
-I am building and documenting my projects here as I learn.
+- [Portfolio Website](https://wa-weru.github.io/portfolio-website/) — My personal technology portfolio.
+
+## Currently Learning
+
+- Python
+- Git and GitHub
+- Computer networking
+- Artificial intelligence and machine learning
+
+## Connect With Me
+
+- [GitHub](https://github.com/wa-weru)
